@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #contenedor-nuestros-proyectos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+            background-color: lightgreen;
+        }
+        section#quienes-somos {
+            background-color: orange;
+        }
+        .item {
+            background-color: wheat;
+            height: 100px;
+            width: 100%;
+            margin-bottom: 10px;
+        }
+        @media (min-width: 768px) {
+            .item {
+                width: 45%;
+            }
+            #contenedor-quienes-somos {
+                display: flex;
+            }
+        }
+        @media (min-width: 1000px) {
+            .item {
+                width: 30%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <section id="nuestros-proyectos">
+        <h1 class="titulo">Nuestros Proyectos</h1>
+        <div id="contenedor-nuestros-proyectos">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item">6</div>
+        </div>
+    </section>
+    <section id="quienes-somos">
+        <h1 class="titulo">Quienes Somos</h1>
+        <div id="contenedor-quienes-somos">
+            <img src="Images/Diseño-sin-título-2021-05-11T165120.480.png" alt="">
+            <div>
+                <h2>Una empresa en constante evolución</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic ipsum fuga molestias. Magnam voluptatum quod deserunt consequuntur, vero nulla explicabo possimus ex sapiente error hic repellat quia non reiciendis corrupti.</p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
